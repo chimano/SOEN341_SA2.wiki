@@ -1,4 +1,4 @@
-Welcome to the SOEN341_SA2 wiki!
+## Welcome to the SOEN341_SA2 wiki!
 
 ### Team Members
 | Username | Name | Student ID |
