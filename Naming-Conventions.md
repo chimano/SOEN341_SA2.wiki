@@ -1,4 +1,4 @@
-# Naming CSS classes
+# Naming in CSS
 
 How to comment in CSS: /* Comment */
 
