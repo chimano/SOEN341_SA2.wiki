@@ -43,6 +43,9 @@ limit = Integer
                    }, ...]
 }
 
+### Sample Request:
+/api/question/order=asc/limit=25
+
 ***
 
 ## Saving a question in the database
@@ -87,6 +90,9 @@ limit = Integer
                   date_created: string
                 }, ...]
 }
+
+### Sample Request:
+/api/answer/q_id=12/order=desc/limit=3
 
 ***
 
