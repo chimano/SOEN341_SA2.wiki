@@ -32,13 +32,15 @@ GET
 ### URL Parameters:
 #### Optional parameters:
 order = {asc, desc}
+
 limit = Integer
 
 ### Success Response:
+
 { question_list: [{ id: int,
                     question: string,
                     date_created: string
-                          }, ...]
+                   }, ...]
 }
 
 ***
@@ -52,8 +54,55 @@ limit = Integer
 POST
 
 ### Data Parameters:
-#### Required Parameters
+#### Required Parameters:
 question = String
+
 ### Success Response:
 It saves the question in the database and it returns the id of the newly created question in the form of:
+{ id: int }
+
+***
+
+## Getting a list of answers for a question
+Returns a json object for a list of answers. By default this list is sorted in descending order by date created and it limits to 10 answers at most.
+
+### URL:
+/api/answer/q_id=:q_id/order=:order/limit=:limit/
+
+### Method:
+GET
+
+### URL Parameters:
+#### Required parameters:
+q_id = Integer, This is the id of the question you want the answers to
+
+#### Optional parameters:
+order = {asc, desc}
+
+limit = Integer
+
+### Success Response:
+{ answer_list: [{ id: int,
+                  answer: string,
+                  date_created: string
+                }, ...]
+}
+
+***
+
+## Saving an answer in the database
+
+### URL:
+/api/answer/
+
+### Method:
+POST
+
+### Data Parameters:
+#### Required Parameters:
+answer = String
+q_id = Integer, This is the id of the question you want to save the answer to
+
+### Success Response:
+It saves the answer in the database and it returns the id of the newly created answer in the form of:
 { id: int }
