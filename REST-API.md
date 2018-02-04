@@ -57,13 +57,3 @@ question = String
 ### Success Response:
 It saves the question in the database and it returns the id of the newly created question in the form of:
 { id: int }
-
-
-endpoint: /api/question/<id>/
-GET:
-returns the question that has the given id
-Example: /api/question/1/ returns the question with the id of 1
-
-endpoint: /api/question/order=<asc,desc>/limit=<int>/
-GET:
-returns at most <limit> amount of questions in an ascending or descending order. It currently orders by date created but that can be changed
