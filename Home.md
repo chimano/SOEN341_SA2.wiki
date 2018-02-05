@@ -1,7 +1,12 @@
 ## Welcome to SOEN341 SA2's project wiki!
-This is the repository for group SA2's from Concordia University's Winter 2018 for SOEN 341 course. The project contained is a website similar to [https://stackoverflow.com/] where questions can be asked, answered, accepted or refused, and also, where answers can be voted. All discussion and documentation concerning the project can be found in this GitHub repository. The software process used to develop the product is the agile methodology.
+This is the repository for group SA2's from Concordia University's Winter 2018 for SOEN 341 course. 
+
+
+The project contained is a website similar to [https://stackoverflow.com/] where questions can be asked, answered, accepted or refused, and also, where answers can be voted. All discussion and documentation concerning the project can be found in this GitHub repository. The software process used to develop the product is the agile methodology.
+
   
-Instructor: Weiyo Shang
+Instructor: Weibo Shang
+
 Teaching Assistant: Yi Zeng
   
 ### Team Members
@@ -24,7 +29,10 @@ Technologies used to develop the website involve HTML, Javascript, Python and SQ
 You can see the database layout [here](https://github.com/chimano/SOEN341_SA2).
 
 ## Tentative Project Sprints
-**Sprint 1:** Setting up the environment.  
+**Sprint 1:** Setting up the environment.
+
 **Sprint 2:** Core features implementation. Setting up testing infrastructure and continuous integration infrastructure.
+
 **Sprint 3:** More features with user feedback. 
+
 **Sprint 4:** More features, bug fixing, testing and wrap up.
