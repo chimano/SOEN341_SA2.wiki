@@ -1,26 +1,26 @@
 1. Go to SOEN341_SA2/stack_overfull/frontend/
 
-$ npm install
+2. $ npm install
 
-Go to SOEN341_SA2/
+3. Go to SOEN341_SA2/
 
-$ pip install virtualenv
+4. $ pip install virtualenv
 
-$ virtualenv venv
+5. $ virtualenv venv
 
-Activate venv, look up online on how to do this it varies from os to os
+6. Activate venv, look up online on how to do this it varies from os to os
 
-On Mac OS:
+⋅⋅⋅On Mac OS:
 
-$ source venv/bin/activate
+⋅⋅⋅$ source venv/bin/activate
 
-$ pip install -r requirement.txt
+⋅⋅⋅$ pip install -r requirement.txt
 
-Get latest settings.py file
+7. Get latest settings.py file
 
-Create a settings.py file in Go to SOEN341_SA2/stack_overfull/stack_overfull
+⋅⋅⋅Create a settings.py file in Go to SOEN341_SA2/stack_overfull/stack_overfull
 
-Copy paste this code into settings.py
+⋅⋅⋅Copy paste this code into settings.py
 
 ```python
 """
