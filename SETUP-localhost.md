@@ -1,4 +1,4 @@
-Go to SOEN341_SA2/stack_overfull/frontend/
+1. Go to SOEN341_SA2/stack_overfull/frontend/
 
 $ npm install
 
