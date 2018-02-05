@@ -5,7 +5,7 @@ This is the repository of group SA2 for SOEN 341 course in Winter 2018 semester 
 The project contained is a website similar to [https://stackoverflow.com/] where questions can be asked, answered, accepted or refused, and also, where answers can be voted. All discussion and documentation concerning the project can be found in this GitHub repository. The software process used to develop the product is the agile methodology.
 
   
-Instructor: Weibo Shang
+Instructor: Weiyi Shang
 
 Teaching Assistant: Yi Zeng
   
