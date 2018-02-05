@@ -1,4 +1,4 @@
-## Welcome to SOEN341 SA2's project wiki!
+## Welcome to SOEN341 SA2's project Wiki!
 This is the repository for group SA2's from Concordia University's Winter 2018 for SOEN 341 course. 
 
 
