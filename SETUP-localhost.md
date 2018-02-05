@@ -10,7 +10,7 @@
 
 6. Activate venv, look up online on how to do this it varies from os to os
 
-⋅⋅⋅On Mac OS:
+...On Mac OS:
 
 ⋅⋅⋅$ source venv/bin/activate
 
