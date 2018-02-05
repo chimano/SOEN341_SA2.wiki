@@ -1,5 +1,5 @@
 ## Welcome to SOEN341 SA2's project Wiki!
-This is the repository for group SA2's from Concordia University's Winter 2018 for SOEN 341 course. 
+This is the repository of group SA2 for SOEN 341 course in Winter 2018 semester of Concordia University.
 
 
 The project contained is a website similar to [https://stackoverflow.com/] where questions can be asked, answered, accepted or refused, and also, where answers can be voted. All discussion and documentation concerning the project can be found in this GitHub repository. The software process used to develop the product is the agile methodology.
