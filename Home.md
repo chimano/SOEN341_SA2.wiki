@@ -1,11 +1,30 @@
-## Welcome to the SOEN341_SA2 wiki!
-
+## Welcome to SOEN341 SA2's project wiki!
+This is the repository for group SA2's from Concordia University's Winter 2018 for SOEN 341 course. The project contained is a website similar to [https://stackoverflow.com/] where questions can be asked, answered, accepted or refused, and also, where answers can be voted. All discussion and documentation concerning the project can be found in this GitHub repository. The software process used to develop the product is the agile methodology.
+  
+Instructor: Weiyo Shang
+Teaching Assistant: Yi Zeng
+  
 ### Team Members
 | Username | Name | Student ID |
 | --- | --- | --- |
-| `guiwukai` | Guillaume Ah-ki | 40024145 |
-| `vincent.sun870530` | Li Sun | 40017648 |
 | `chimano` | Chirac Manoukian | 40028500 |
+| `guiwukai` | Guillaume Ah-ki | 40024145 |
+| `anthonyle17` | Anthony Le | 40001837 |
+| `vincent.sun870530` | Li Sun | 40017648 |
+| `lokevin88` | Kevin Lo | 40032509 |
+| `irinafakotakis` | Irina Fakotakis | 40029185 |
+| `dobrovv` | Vladislav Dobrov | 27771363 | 
+| `alireza260` | Alireza Sari | 40032394 |
+  
+## Setup
+Building and running the website requires React that can be found [here](https://reactjs.org/).
+The building of the site also requires the web framwork Django that can be found [here](https://www.djangoproject.com/).
+Technologies used to develop the website involve HTML, Javascript, Python and SQLite database.
+
+You can see the database layout [here](https://github.com/chimano/SOEN341_SA2).
 
 ## Tentative Project Sprints
 **Sprint 1:** Setting up the environment.  
+**Sprint 2:** Core features implementation. Setting up testing infrastructure and continuous integration infrastructure.
+**Sprint 3:** More features with user feedback. 
+**Sprint 4:** More features, bug fixing, testing and wrap up.
