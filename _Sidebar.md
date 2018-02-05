@@ -5,3 +5,5 @@
 * [Sprint Goals](https://github.com/chimano/SOEN341_SA2/wiki/Sprint-Logs)
 * [Meeting Minutes](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs)
 * [User Stories](https://github.com/chimano/SOEN341_SA2/wiki/User-Stories-Logs)
+* [SETUP for localhost](https://github.com/chimano/SOEN341_SA2/wiki/SETUP-localhost)
+
