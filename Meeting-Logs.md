@@ -1,0 +1,234 @@
+
+
+## Content
+### Sprint 1
+* [Meeting 1](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-1) on January 19, 2018
+* [Meeting 2](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-2) on January 25, 2018
+* [Meeting 3](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-3) on January 26, 2018
+* [Meeting 4](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-4) on January 28, 2018
+### Sprint 2
+* [Meeting 5](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-5) on February 2, 2018
+* [Meeting 6](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-6) on February 4, 2018
+### Sprint 3
+* [Meeting ]
+* [Meeting ]
+* [Meeting ]
+### Sprint 4
+* [Meeting ]
+* [Meeting ]
+* [Meeting ]
+
+
+## Meeting Minutes
+
+
+
+## Meeting #1
+**Call to order**  
+The tutorial meeting was held at 12:15PM on January 19, 2018 at John Molson School of Business 3.285.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari
+
+**Missing members**  
+Guillaume Ah-ki
+  
+**Open issues**
+* Introduction of team members.  
+* Technologies to be used for the project.  
+* Pick a team leader.  
+* Usage of GitHub.
+* Make a Pull Request for every member by the next tutorial meeting on January 26, 2018 at 12:15PM.
+* Read on GitHub and technologies used.
+  
+**Accomplished actions**
+* Each team member introduced themselves and discussed past coding experience.
+* Python (back-end), Javascript and React (front-end) will be the technologies utilized for the website.
+* Slack was chosen as a communication mean due to its user-friendly features.
+* Chirac was chosen as the team leader.
+* GitHub repository created and named as SOEN341_SA2.
+  
+**Adjournment**  
+The meeting was adjourned at 1:05PM.  
+Minutes submitted by Anthony Le.
+  
+**Next meeting**  
+January 25, 2018 at 7:00PM on Slack.
+  
+  
+## Meeting #2
+**Call to order**  
+The scrum meeting was held at 7:00PM on January 25, 2018 on Slack.
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Kevin Lo, Vladislav Dobrov, Alireza Sari
+  
+**Late members**  
+Irina Fakotakis, Guillaume Ah-ki, Li Sun
+
+**Open issues**
+* Discuss about GitHub issues for beginners, particularly a very large amount of code that was commited  by a member and merged into the master brand without permission.
+* Divide team for front end and back end coding.
+* Keep reading on GitHub and technologies used.
+  
+**Accomplished actions**
+* Chirac modified the repository by removing the large amount of code that was commited by accident. He also restricted merges to the master branch, unless reviewed by another team member. 
+* Chirac explained the workflow regarding issues on GitHub.
+  
+**Adjournment**  
+The meeting was adjourned at 9:53PM.  
+Minutes submitted by Anthony Le. 
+  
+**Next meeting**  
+January 26, 2018 at 12:15PM in tutorial class John Molson School of Business 3.285.
+  
+  
+## Meeting #3
+**Call to order**  
+The tutorial meeting was held at 12:15PM on January 26, 2018 at John Molson School of Business 3.285. 
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Kevin Lo, Vladislav Dobrov, Alireza Sari, Irina Fakotakis
+  
+**Late members**  
+Guillaume Ah-ki, Li Sun
+  
+**Open issues** 
+* Requires everything to be logged, such as scrums and meetings.
+* Discuss features desired for next scrum meeting on Slack.
+* Keep reading on GitHub and technologies used.
+  
+**Accomplished actions**
+* Chirac explained why it is important to keep the repository organized and tidy.
+* Chirac gave a short crash course on GitHub and Django.
+* Guillaume gave a short crash course on React.
+* Usage of minimum Python version of 3.5.
+* Usage of data with AWS.
+  
+**Adjournment**  
+The meeting was adjourned at 1:05PM.   
+Minutes submitted by Anthony Le. 
+  
+**Next meeting**  
+January 28, 2018 at 7:00PM on Slack.  
+
+  
+## Meeting #4
+**Call to order**  
+The scrum meeting was held at 7:00PM on January 28, 2018 on Slack.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Vladislav Dobrov, Li Sun
+  
+**Late members**  
+Kevin Lo
+
+**Missing members**  
+Guillaume Ah-ki, Alireza Sari, Irina Fakotakis
+  
+**Open issues**
+* Discuss about the installation of technologies required for the project.
+* Discuss core features desired.
+* Keep reading on GitHub and technologies used.
+  
+**Accomplished actions**
+* Comment and review the Pull Request for the base Django files.
+* Work locally and not host on AWS.
+* Install pip with Python.
+* Install Virtualenv. 
+* Use SQLite as default database system.
+* Three core features were decided:
+    1. Asking and answering questions:  
+         Story points: 5  
+    2. Login system:  
+         Story points: 5  
+    3. Accepting and rejecting answers:  
+         Story points: 2
+  
+**Adjournment**  
+The meeting was adjourned at 9:14PM.  
+Minutes submitted by Anthony Le.  
+  
+**Next meeting**  
+February 2, 2018 at 12:15PM in tutorial class John Molson School of Business 3.285.  
+  
+  
+## Meeting #5
+**Call to order**  
+The tutorial meeting was held at 12:15PM on February 2, 2018 at John Molson School of Business 3.285.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
+  
+**Teaching Assitant Yi Zeng comments**
+* Log everything on GitHub's Wiki.
+* TA does not want only 2-3 members to work on the project. It has to be the whole team
+* Divide equally tasks.
+* Discuss tasks to be completed by next tutorial meeting on February 9th, 2018.
+
+**Open issues**
+* Discuss tasks to be completed by next tutorial meeting on February 9th, 2018.
+* Plan all tasks to be completed by Sprint 2.
+* Assign members to specific tasks to complete. 
+  
+**Accomplished actions**
+* Chirac was able to setup a running, working code serving a HTML page on the database.
+* Guillaume was able to build a homepage for the website.
+* Familiarized with technologies used.
+* Guillaume will host a crash course on React on Monday or Tuesday at Concordia University in order to help the team. Time and location TBD.
+* Tasks assigned to members to be **completed** by next tutorial meeting on February 9th, 2018:
+    1. Home page:  
+        Front end: Li  
+        Back end: Irina   
+    2. Login system:  
+        Front end: Guillaume  
+        Back end: Vladislav   
+    3. Asking and answering questions:  
+        Front end: Kevin  
+        Back end: Chirac  
+* Tasks assigned to members to be **started** by next tutorial meeting on February 9th, 2018:  
+    1. Wiki:  
+        Front end: Anthony  
+    2. Search engine:  
+        Front end: Anthony  
+    3. Accepting and rejecting answers:  
+        Back end: Alireza
+
+**Adjournment**  
+The meeting was adjourned at 1:05PM.    
+Minutes submitted by Anthony Le.
+  
+**Next meeting**  
+February 4, 2018 at 7:00PM on Slack. 
+
+
+## Meeting #6
+**Call to order**  
+The scrum meeting was held at 7:00PM on February 4, 2018 on Slack.  
+
+**Call to order MODIFIED**  
+The scrum meeting was requested to be held at 7:30PM by Anthony Le on February 4, 2018 on Slack, approved by the team.
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari
+
+**Missing members**  
+Guillaume Ah-ki (Team was aware he was going to be absent)
+  
+**Open issues**
+* Discuss issues on tasks assigned to each member
+* Discuss the time and location for the crash course on React given by Guillaume.
+  
+**Accomplished actions**
+* Each member read specifically on the way to use the technologies in order to complete their tasks.
+* Anthony will update the Wiki by the night of this scrum, February 4, 2018.
+* Vladislav worked on the user login and will push it on GitHub the day after this scrum.
+* Chirac finished the back end coding for the issue of Asking and Answering Questions. He also uploaded the REST API Documentation on the Wiki to show how to use it.
+* Chirac showed the team how to test the code by adding Webpack and Settings files.
+
+**Adjournment**  
+The meeting was adjourned at 8:30PM.  
+Minutes submitted by Anthony Le.
+
+**Next meeting**  
+February 6, 2018. Time and location TBD.
