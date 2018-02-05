@@ -1,15 +1,27 @@
 Go to SOEN341_SA2/stack_overfull/frontend/
+
 $ npm install
+
 Go to SOEN341_SA2/
+
 $ pip install virtualenv
+
 $ virtualenv venv
+
 Now you activate venv, look up online on how to do this it varies from os to os
+
 On Mac OS:
+
 $ source venv/bin/activate
+
 $ pip install -r requirement.txt
+
 Get latest settings.py file
+
 Create a settings.py file in Go to SOEN341_SA2/stack_overfull/stack_overfull
+
 Copy paste this code into settings.py
+
 ```python
 """
 Django settings for stack_overfull project.
