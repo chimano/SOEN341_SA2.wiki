@@ -12,15 +12,15 @@
 
 * On Mac OS:
 
-⋅⋅⋅$ source venv/bin/activate
+   $ source venv/bin/activate
 
-⋅⋅⋅$ pip install -r requirement.txt
+   $ pip install -r requirement.txt
 
 7. Get latest settings.py file
 
-⋅⋅⋅Create a settings.py file in Go to SOEN341_SA2/stack_overfull/stack_overfull
+   Create a settings.py file in Go to SOEN341_SA2/stack_overfull/stack_overfull
 
-⋅⋅⋅Copy paste this code into settings.py
+   Copy paste this code into settings.py
 
 ```python
 """
