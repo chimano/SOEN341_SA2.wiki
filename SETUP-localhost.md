@@ -14,9 +14,9 @@
 
    Activate **venv** (look up online on how to do this it varies from os to os) 
    
-   For Mac OS: `$ source venv/bin/activate`
+   * For Mac OS: `$ source venv/bin/activate`
 
-   For Window: `$ virtualenv\Scripts\activate.bat`
+   * For Window: `$ virtualenv\Scripts\activate.bat`
 
    `$ pip install -r requirement.txt`
 
