@@ -2,6 +2,10 @@
 
    `$ npm install` (install all the dependencies)
 
+   `$ npm install -g webpack` (if you don't have webpack)
+
+   `$ webpack` (generate a bundle)
+
 2. While in SOEN341_SA2/
 
    `$ pip install virtualenv`
@@ -18,13 +22,7 @@
 
 4. Create a file in SOEN341_SA2/stack_overfull/ called **stackoverfull.db**
 
-5. While in SOEN341_SA2/stack_overfull/frontend/
-
-   `$ npm install -g webpack` (if you don't have webpack)
-
-   `$ webpack` (generate a bundle)
-
-6. While in SOEN341_SA2/stack_overfull/ 
+5. While in SOEN341_SA2/stack_overfull/ 
 
    `$ python manage.py migrate`
 
