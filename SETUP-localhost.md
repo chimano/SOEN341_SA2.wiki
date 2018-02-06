@@ -2,7 +2,7 @@
 
    `$ npm install` (install all the dependencies)
 
-   `$ npm install -g webpack` (if you don't have webpack)
+   `$ npm install -g webpack` (install webpack if you don't have it)
 
    `$ webpack` (generate a bundle)
 
