@@ -10,9 +10,7 @@
 
 6. Activate venv, look up online on how to do this it varies from os to os
 
-* On Mac OS:
-
-   $ source venv/bin/activate
+* On Mac OS: $ source venv/bin/activate
 
 7. $ pip install -r requirement.txt
 
