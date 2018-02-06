@@ -1,6 +1,6 @@
 1. While in SOEN341_SA2/stack_overfull/frontend/
 
-   `$ npm install` (install all the dependencies)
+   `$ npm install` (install all the frontend dependencies)
 
    `$ npm install -g webpack` (install webpack if you don't have it)
 
@@ -18,7 +18,7 @@
 
    * For Window: `$ virtualenv\Scripts\activate.bat`
 
-   `$ pip install -r requirement.txt`
+   `$ pip install -r requirement.txt` (install backend dependencies)
 
 3. Get latest **settings.py** file and put it in the SOEN341_SA2/stack_overfull/stack_overfull directory
 
