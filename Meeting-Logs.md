@@ -233,3 +233,28 @@ Minutes submitted by Anthony Le.
 
 **Next meeting**  
 February 6, 2018. Time and location TBD.
+
+## Meeting #7
+**Call to order**  
+The optional tutorial for react meeting was held at 1:00PM on February 6, 2018 in H921.  
+
+**Call to order MODIFIED**  
+The tutorial for react meeting was requested to be held at 1PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
+  
+**Attendees**  
+Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
+
+**Missing members**  
+
+**Open issues**
+* Discussed issues on doing fetch request to database
+* Discussed problems with sqlite3 on windows 8.1
+* Added instruction for the SETUP in the wiki for mac users
+  
+**Accomplished actions**
+* Learned more about react
+* Learned how to initialize project
+* Updated the SETUP page in the wiki
+* Learned how to open the database file in terminal
+
+Minutes submitted by Guillaume Ah-ki
