@@ -22,7 +22,7 @@
 
    `$ npm install -g webpack` (if you don't have webpack)
 
-   `$ webpack (generate a bundle)`
+   `$ webpack` (generate a bundle)
 
 6. While in SOEN341_SA2/stack_overfull/ 
 
