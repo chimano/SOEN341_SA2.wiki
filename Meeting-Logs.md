@@ -241,8 +241,6 @@ The optional tutorial for react meeting was requested to be held at 1:00PM by Al
 **Attendees**  
 Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 
-**Missing members**  
-
 **Open issues**
 * Discussed issues on doing fetch request to database
 * Discussed problems with sqlite3 on windows 8.1
