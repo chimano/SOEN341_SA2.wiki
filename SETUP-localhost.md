@@ -16,7 +16,7 @@
 
 3. Get latest **settings.py** file and put it in the SOEN341_SA2/stack_overfull/stack_overfull directory
 
-4. Create a file in SOEN341_SA2/stack_overfull/ called stackoverfull.db
+4. Create a file in SOEN341_SA2/stack_overfull/ called **stackoverfull.db**
 
 5. While in SOEN341_SA2/stack_overfull/frontend/
 
