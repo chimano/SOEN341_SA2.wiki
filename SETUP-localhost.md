@@ -8,19 +8,19 @@
 
    $ virtualenv venv
 
-   Activate venv, look up online on how to do this it varies from os to os, 
+   Activate **venv**, look up online on how to do this it varies from os to os, 
    
    On Mac OS it's: $ source venv/bin/activate
 
    $ pip install -r requirement.txt
 
-3. Get latest settings.py file and put it in the SOEN341_SA2/stack_overfull/stack_overfull directory
+3. Get latest **settings.py** file and put it in the SOEN341_SA2/stack_overfull/stack_overfull directory
 
 4. Create a file in SOEN341_SA2/stack_overfull/ called stackoverfull.db
 
 5. While in SOEN341_SA2/stack_overfull/frontend/
 
-   $ npm install -g webpack
+   $ npm install -g webpack (if you don't have webpack)
 
    $ webpack
 
