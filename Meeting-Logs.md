@@ -238,7 +238,7 @@ February 6, 2018. Time and location TBD.
 **Call to order**  
 The optional tutorial for react meeting was held at 1:00PM on February 6, 2018 in H921.  
 
-**Call to order MODIFIED**  
+**Call to order**  
 The tutorial for react meeting was requested to be held at 1PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
   
 **Attendees**  
