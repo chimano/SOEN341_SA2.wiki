@@ -1,3 +1,5 @@
+# Initialization
+
 1. While in `SOEN341_SA2/stack_overfull/frontend/`
 
    `$ npm install` (install all the frontend dependencies)
