@@ -12,9 +12,11 @@
 
    `$ virtualenv venv`
 
-   Activate **venv**, look up online on how to do this it varies from os to os, 
+   Activate **venv** (look up online on how to do this it varies from os to os) 
    
-   On Mac OS it's: `$ source venv/bin/activate`
+   For Mac OS: `$ source venv/bin/activate`
+
+   For Window: `$ virtualenv\Scripts\activate.bat`
 
    `$ pip install -r requirement.txt`
 
