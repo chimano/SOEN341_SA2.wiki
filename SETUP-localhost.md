@@ -6,7 +6,7 @@
 
    `$ webpack` (generate a bundle)
 
-2. While in SOEN341_SA2/
+2. While in `SOEN341_SA2/`
 
    `$ pip install virtualenv`
 
@@ -20,11 +20,11 @@
 
    `$ pip install -r requirement.txt` (install backend dependencies)
 
-3. Get latest **settings.py** file and put it in the SOEN341_SA2/stack_overfull/stack_overfull directory
+3. Get latest **settings.py** file and put it in the `SOEN341_SA2/stack_overfull/stack_overfull` directory
 
-4. Create a file in SOEN341_SA2/stack_overfull/ called **stackoverfull.db**
+4. Create a file in `SOEN341_SA2/stack_overfull/` called **stackoverfull.db**
 
-5. While in SOEN341_SA2/stack_overfull/ 
+5. While in `SOEN341_SA2/stack_overfull/` 
 
    `$ python manage.py migrate` (Django’s way of propagating changes you make to your models)
 
