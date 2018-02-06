@@ -14,9 +14,9 @@
 
    $ source venv/bin/activate
 
-   $ pip install -r requirement.txt
+7. $ pip install -r requirement.txt
 
-7. Get latest settings.py file
+8. Get latest settings.py file
 
    Create a settings.py file in Go to SOEN341_SA2/stack_overfull/stack_overfull
 
