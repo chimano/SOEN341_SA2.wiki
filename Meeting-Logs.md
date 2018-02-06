@@ -243,8 +243,8 @@ Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
 * Discussed issues on doing fetch request to database
-* Discussed problems with sqlite3 on windows 8.1
-* Added instruction for the SETUP in the wiki for mac users
+* Discussed problems with sqlite3 on Windows 8.1
+* Added instruction for the SETUP in the wiki for Mac users
   
 **Accomplished actions**
 * Learned more about react
@@ -252,4 +252,6 @@ Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 * Updated the SETUP page in the wiki
 * Learned how to open the database file in terminal
 
+**Adjournment**  
+The meeting was adjourned at 2:10PM.  
 Minutes submitted by Guillaume Ah-ki
