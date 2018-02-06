@@ -1,6 +1,6 @@
 1. While in SOEN341_SA2/stack_overfull/frontend/
 
-   $ npm install
+   $ npm install (install all the dependencies)
 
 2. While in SOEN341_SA2/
 
