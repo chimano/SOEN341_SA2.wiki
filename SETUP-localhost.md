@@ -26,6 +26,6 @@
 
 6. While in SOEN341_SA2/stack_overfull/ 
 
-  `$ python manage.py migrate`
+   `$ python manage.py migrate`
 
    `$ python manage.py runserver`
