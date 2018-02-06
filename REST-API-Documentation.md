@@ -16,7 +16,7 @@ GET
 id = Integer
 
 ### Success Response:
-{ id: Integer, question: String, date_created: String }
+{ id: Integer, question_text: String, date_created: String }
 
 ***
 
@@ -38,7 +38,7 @@ limit = Integer
 ### Success Response:
 
 { question_list: [{ id: int,
-                    question: string,
+                    question_text: string,
                     date_created: string
                    }, ...]
 }
@@ -86,7 +86,7 @@ limit = Integer
 
 ### Success Response:
 { answer_list: [{ id: int,
-                  answer: string,
+                  answer_text: string,
                   date_created: string
                 }, ...]
 }
