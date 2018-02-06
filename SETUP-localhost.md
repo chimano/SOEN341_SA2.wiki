@@ -8,9 +8,7 @@
 
    $ virtualenv venv
 
-   Activate venv, look up online on how to do this it varies from os to os
-
-   On Mac OS: $ source venv/bin/activate
+   Activate venv, look up online on how to do this it varies from os to os, On Mac OS it's: $ source venv/bin/activate
 
    $ pip install -r requirement.txt
 
