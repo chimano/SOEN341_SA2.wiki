@@ -27,6 +27,7 @@ The building of the site also requires the web framwork Django that can be found
 Technologies used to develop the website involve HTML, Javascript, Python and SQLite database.
 
 You can see the database layout [here](https://github.com/chimano/SOEN341_SA2).
+Please follow the instructions [here](https://github.com/chimano/SOEN341_SA2/wiki/How-to-set-up-environment) in order to run the website.
 
 ## Tentative Project Sprints
 **Sprint 1:** Setting up the environment.
