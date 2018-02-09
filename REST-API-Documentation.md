@@ -1,6 +1,8 @@
 * [Getting a single question](#getting-a-single-question) 
 * [Getting a list of questions](#getting-a-list-of-questions) 
-
+* [Saving a question in the database](#saving-a-question-in-the-database) 
+* [Getting a list of answers for a question](#getting-a-list-of-answers-for-a-question)
+* [Saving an answer in the database](#saving-an-answer-in-the-database)
 
 # REST API Documentation
 
