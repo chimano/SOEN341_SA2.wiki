@@ -1,4 +1,6 @@
 * [Getting a single question](#getting-a-single-question) 
+* [Getting a list of questions](#getting-a-list-of-questions) 
+
 
 # REST API Documentation
 
