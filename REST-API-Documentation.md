@@ -1,4 +1,4 @@
-[Heading](## Getting a single question) 
+[Heading](#Getting a single question) 
 
 # REST API Documentation
 
