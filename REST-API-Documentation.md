@@ -22,7 +22,7 @@ GET
 id = Integer
 
 ### Success Response:
-{ id: Integer, question_text: String, date_created: String }
+{ id: Integer, question_text: String, date_created: String, user_id: { username: String } }
 
 ***
 
@@ -30,7 +30,7 @@ id = Integer
 Returns a json object of a list of questions. By default this list is sorted in descending order by date created and it limits to 10 questions at most.
 
 ### URL:
-/api/question/order=:order/limit=:limit/
+/api/question/
 
 ### Method:
 GET
@@ -45,12 +45,15 @@ limit = Integer
 
 { question_list: [{ id: int,
                     question_text: string,
-                    date_created: string
+                    date_created: string,
+                    user_id: {
+                        username: string
+                    }
                    }, ...]
 }
 
 ### Sample Request:
-/api/question/order=asc/limit=25
+/api/question/?limit=10&order=desc
 
 ***
 
@@ -76,7 +79,7 @@ It saves the question in the database and it returns the id of the newly created
 Returns a json object for a list of answers. By default this list is sorted in descending order by date created and it limits to 10 answers at most.
 
 ### URL:
-/api/answer/q_id=:q_id/order=:order/limit=:limit/
+/api/answer/
 
 ### Method:
 GET
@@ -93,12 +96,15 @@ limit = Integer
 ### Success Response:
 { answer_list: [{ id: int,
                   answer_text: string,
-                  date_created: string
+                  date_created: string,
+                  user_id: {
+                      username: string
+                  }
                 }, ...]
 }
 
 ### Sample Request:
-/api/answer/q_id=12/order=desc/limit=3
+/api/answer/?q_id=5&order=asc&limit=100
 
 ***
 
