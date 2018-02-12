@@ -279,7 +279,7 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
 **Accomplished actions**
 * Assignment of tasks to be completed before the end of sprint 2:
     1. Accepting and rejecting answers
-    2. Voting system:
+    2. Voting system: 
         Upvoting and downvoting  
 * Discussion on the voting system functionality.
 * Discussion on the search system functionality.
