@@ -143,7 +143,6 @@ vote_type = "UP" or "DOWN"
 a_id = Integer, This is the id of the answer you want to vote for
 
 ### Success Response:
-It saves the answer in the database and it returns the id of the newly created answer in the form of:
 {'sucess': 'Upvoted the answer'}
 
 ***
@@ -162,5 +161,4 @@ vote_type = "UP" or "DOWN"
 q_id = Integer, This is the id of the question you want to vote for
 
 ### Success Response:
-It saves the answer in the database and it returns the id of the newly created answer in the form of:
 {'sucess': 'Upvoted the question'}
