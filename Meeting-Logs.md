@@ -260,10 +260,10 @@ Minutes submitted by Guillaume Ah-ki
 
 ## Meeting #8
 **Call to order**  
-The optional tutorial for react meeting was requested to be held at 1:00PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
+The tutorial meeting was held at 12:15PM on February 2, 2018 at John Molson School of Business 3.285.  
   
 **Attendees**  
-Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
 * Discussed issues on doing fetch request to database
@@ -277,15 +277,15 @@ Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 * Learned how to open the database file in terminal
 
 **Adjournment**  
-The meeting was adjourned at 2:10PM.  
-Minutes submitted by Guillaume Ah-ki
+The meeting was adjourned at 1:14PM.  
+Minutes submitted by Anthony Le
 
 ## Meeting #9
 **Call to order**  
-The optional tutorial for react meeting was requested to be held at 1:00PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
+The scrum meeting was held at 7:00PM on February 4, 2018 on Slack.  
   
 **Attendees**  
-Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
 * Discussed issues on doing fetch request to database
@@ -299,5 +299,5 @@ Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 * Learned how to open the database file in terminal
 
 **Adjournment**  
-The meeting was adjourned at 2:10PM.  
-Minutes submitted by Guillaume Ah-ki
+The meeting was adjourned at 8:04PM.  
+Minutes submitted by Anthony Le
