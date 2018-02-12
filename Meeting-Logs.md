@@ -315,7 +315,6 @@ Definitions:
     4. Downvoting an answer: -1 to votes for the answer.  
 
 Let USER1 be the one asking the question, and PUBLIC be other users answering the question. Questions are arranged by ascending order of votes. In other words, questions with the lowest votes will be at the bottom of the page. On the other hand, the question with the highest votes will be at the top of the page, either immediately underneath the "accepted" answer, or at its location, because it is the "accepted" answer and it is also the one with the most votes.  
-
     1. Solely USER1 can accept or reject answers.  
     2. USER1 can upvote or downvote answers.  
     3. PUBLIC can upvote or downvote answers.  
