@@ -3,6 +3,8 @@
 * [Saving a question in the database](#saving-a-question-in-the-database) 
 * [Getting a list of answers for a question](#getting-a-list-of-answers-for-a-question)
 * [Saving an answer in the database](#saving-an-answer-in-the-database)
+* [Voting for an answer](#voting-for-an-answer)
+* [Voting for a question](#voting-for-a-question)
 
 # REST API Documentation
 
@@ -146,7 +148,7 @@ It saves the answer in the database and it returns the id of the newly created a
 
 ***
 
-## Voting for an answer
+## Voting for a question
 
 ### URL:
 /api/question/vote/
