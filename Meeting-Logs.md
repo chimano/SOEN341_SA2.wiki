@@ -10,6 +10,8 @@
 * [Meeting 5](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-5) on February 2, 2018
 * [Meeting 6](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-6) on February 4, 2018
 * [Meeting 7](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-7) on February 6, 2018
+* [Meeting 8](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-8) on February 9, 2018
+* [Meeting 9](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-9) on February 11, 2018
 ### Sprint 3
 * [Meeting ]
 * [Meeting ]
@@ -235,6 +237,50 @@ Minutes submitted by Anthony Le.
 February 6, 2018. Time and location TBD.
 
 ## Meeting #7
+**Call to order**  
+The optional tutorial for react meeting was requested to be held at 1:00PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
+  
+**Attendees**  
+Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
+
+**Open issues**
+* Discussed issues on doing fetch request to database
+* Discussed problems with sqlite3 on Windows 8.1
+* Added instruction for the SETUP in the wiki for Mac users
+  
+**Accomplished actions**
+* Learned more about react
+* Learned how to initialize project
+* Updated the SETUP page in the wiki
+* Learned how to open the database file in terminal
+
+**Adjournment**  
+The meeting was adjourned at 2:10PM.  
+Minutes submitted by Guillaume Ah-ki
+
+## Meeting #8
+**Call to order**  
+The optional tutorial for react meeting was requested to be held at 1:00PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
+  
+**Attendees**  
+Anthony Le, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
+
+**Open issues**
+* Discussed issues on doing fetch request to database
+* Discussed problems with sqlite3 on Windows 8.1
+* Added instruction for the SETUP in the wiki for Mac users
+  
+**Accomplished actions**
+* Learned more about react
+* Learned how to initialize project
+* Updated the SETUP page in the wiki
+* Learned how to open the database file in terminal
+
+**Adjournment**  
+The meeting was adjourned at 2:10PM.  
+Minutes submitted by Guillaume Ah-ki
+
+## Meeting #9
 **Call to order**  
 The optional tutorial for react meeting was requested to be held at 1:00PM by Alireza Sari, Anthony Le and Irina Fakotakis on February 6, 2018 on Slack, hosted by Guillaume Ah-ki, approved by the team.
   
