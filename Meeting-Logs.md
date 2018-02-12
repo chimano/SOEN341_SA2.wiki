@@ -307,8 +307,8 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
 **Accomplished actions**
 * Page for each question and its answers is implemented.
 * Voting system back end will be implemented by the same night.
-* Team agreed on a voting system functionality.
-  Definitions:
+* Team agreed on a voting system functionality.   
+Definitions:
     1. Accepting an answer: marks the answer as the highest one automatically (closest one to the question).  
     2. Rejecting an answer: marks the answer as "rejected".  
     3. Upvoting an answer: +1 to votes for the answer.  
