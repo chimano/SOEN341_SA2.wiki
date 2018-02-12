@@ -281,6 +281,7 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
     1. Accepting and rejecting answers
     2. Voting system:  
         Upvoting and downvoting  
+    3. Page for each question and its answers
 * Discussion on the voting system functionality.
 * Discussion on the search system functionality.
 
@@ -299,15 +300,24 @@ The scrum meeting was held at 7:00PM on February 11, 2018 on Slack.
 Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
-* Discussed issues on doing fetch request to database
-* Discussed problems with sqlite3 on Windows 8.1
-* Added instruction for the SETUP in the wiki for Mac users
+* Finish the features discussed in previous meeting by February 13, 2018.
+* Discuss if any member needs assistance.
+* Discuss voting system functionality.
   
 **Accomplished actions**
-* Learned more about react
-* Learned how to initialize project
-* Updated the SETUP page in the wiki
-* Learned how to open the database file in terminal
+* Page for each question and its answers is implemented.
+* Voting system back end will be implemented by the same night.
+* Team agreed on a voting system functionality.
+  Definitions:
+    1. Accepting an answer: marks the answer as the highest one automatically (closest one to the question).  
+    2. Rejecting an answer: marks the answer as "rejected".  
+    3. Upvoting an answer: +1 to votes for the answer.  
+    4. Downvoting an answer: -1 to votes for the answer.  
+
+Let USER1 be the one asking a question, and PUBLIC be other users answering the questions:
+    1. Solely USER1 can accept or reject answers.  
+    1. USER1 can upvote or downvote answers.
+    2. PUBLIC can upvote or downvote answers.  
 
 **Adjournment**  
 The meeting was adjourned at 8:04PM.  
