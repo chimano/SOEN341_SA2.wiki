@@ -50,7 +50,8 @@ limit = Integer
                     date_created: string,
                     user_id: {
                         username: string
-                    }
+                    },
+                    points: Integer
                    }, ...]
 }
 
@@ -101,7 +102,8 @@ limit = Integer
                   date_created: string,
                   user_id: {
                       username: string
-                  }
+                  },
+                  point: Integer
                 }, ...]
 }
 
