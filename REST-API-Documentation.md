@@ -142,6 +142,7 @@ POST
 ### Data Parameters:
 #### Required Parameters:
 vote_type = "UP" or "DOWN"
+
 a_id = Integer, This is the id of the answer you want to vote for
 
 ### Success Response:
@@ -160,6 +161,7 @@ POST
 ### Data Parameters:
 #### Required Parameters:
 vote_type = "UP" or "DOWN"
+
 q_id = Integer, This is the id of the question you want to vote for
 
 ### Success Response:
