@@ -5,6 +5,7 @@
 * [Saving an answer in the database](#saving-an-answer-in-the-database)
 * [Voting for an answer](#voting-for-an-answer)
 * [Voting for a question](#voting-for-a-question)
+* [Registering a user](#registering-a-user)
 
 # REST API Documentation
 
@@ -166,3 +167,48 @@ q_id = Integer, This is the id of the question you want to vote for
 
 ### Success Response:
 {'sucess': 'Upvoted the question'}
+
+## Registering a user
+Registers a new user. If successful, the new user is associated with the sessionid and logged in.
+Returns a json representation of the registered user using the user_to_dict serializer.
+If not successful, returns a error message.
+
+### URL:
+/api/user/register/
+
+### Method:
+POST
+
+### Data Parameters:
+#### Required parameters:
+username = String, password = String
+#### Optional parameters:
+email = String
+
+### Sample Response:
+`{
+    "id": 6,
+    "password": "pbkdf2_sha256$100000$etEbXsxl5tZB$/seTO4+B7dLMAIeHtnFxMBi1jjKLLMxXmcHILir8DTc=",
+    "last_login": "2018-02-18T00:05:34.662Z",
+    "is_superuser": false,
+    "username": "myuser2",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2018-02-18T00:05:34.361Z",
+    "groups": [],
+    "user_permissions": [],
+    "profile": {
+        "id": 6,
+        "user_id": 6,
+        "about_me": "Add something about yourself",
+        "reputation": 0,
+        "upvoted_questions": [],
+        "downvoted_questions": [],
+        "upvoted_answers": [],
+        "downvoted_answers": []
+    }
+}`
+
