@@ -6,6 +6,7 @@
 * [Voting for an answer](#voting-for-an-answer)
 * [Voting for a question](#voting-for-a-question)
 * [Registering a user](#registering-a-user)
+* [Searching for a question](#searching-for-a-question)
 
 # REST API Documentation
 
@@ -168,6 +169,8 @@ q_id = Integer, This is the id of the question you want to vote for
 ### Success Response:
 {'sucess': 'Upvoted the question'}
 
+***
+
 ## Registering a user
 Registers a new user. If successful, the new user is associated with the sessionid and logged in.
 Returns a json representation of the registered user using the user_to_dict serializer.
@@ -212,3 +215,37 @@ email = String
     }
 }`
 
+***
+## Searching for a question
+Given a query string searches for questions that either contain the query in question_text or in username.
+The format is similar to [Getting a list of questions](#getting-a-list-of-questions). If successful, returns a json representation of the questions using the QuestionSerializer. By default this list is sorted in descending order by date created and it limits to 10 questions at most. If not successful, returns a error message.
+
+### URL:
+/api/search/
+
+### Method:
+GET
+
+### URL Parameters:
+#### Optional parameters:
+q = String (default ' ' )
+
+order = {asc, desc}
+
+limit = Integer (default 10)
+
+### Success Response:
+QuestionSerializer:
+
+{ question_list: [{ id: int,
+                    question_text: string,
+                    date_created: string,
+                    user_id: {
+                        username: string
+                    },
+                    points: Integer
+                   }, ...]
+}
+
+### Sample Request:
+/api/search/?q=how+to&limit=10&order=desc
