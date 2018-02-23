@@ -9,3 +9,5 @@ How to write class names:
 **.block__element** represents a descendent of **.block**.
 
 **.block--modifier** represents a different state or version of **.block**.
+
+**.ComponentName__block--modifier** always add Component name at the beginning of class name to remove conflicts.
