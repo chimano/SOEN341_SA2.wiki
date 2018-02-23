@@ -10,4 +10,4 @@ How to write class names:
 
 **.ComponentName__block__element** represents a descendent of **block**.
 
-**.ComponentName__block--modifier** represents a different state or version of **.block**.
+**.ComponentName__block--modifier** represents a different state or version of **block**.
