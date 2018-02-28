@@ -4,8 +4,9 @@
 
    `$ npm install` (install all the frontend dependencies)
 
-   `$ npm install -g webpack@3.10.0 (install webpack if you don't have it.)
-      (If you already install latest version, use $ npm uninstall -g webpack to delete webpack)
+   `$ npm install -g webpack@3.10.0` (install webpack if you don't have it.)
+
+      (If you already install latest version, use `$ npm uninstall -g webpack` to delete webpack)
    
    `$ webpack` (generate a bundle)
 
