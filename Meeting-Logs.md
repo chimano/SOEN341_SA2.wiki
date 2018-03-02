@@ -353,3 +353,40 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
 **Adjournment**  
 The meeting was adjourned at 1:10PM.  
 Minutes submitted by Anthony Le
+
+**Next meeting**  
+February 20, 2018 at 3:00PM on Slack. 
+
+## Meeting #11
+**Call to order**  
+The scrum meeting was held at 3:00PM on February 20, 2018 on Slack.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
+
+**Open issues**
+* Finish the features discussed in previous meeting by February 13, 2018.
+* Discuss if any member needs assistance.
+* Discuss voting system functionality.
+  
+**Accomplished actions**
+* Page for each question and its answers is implemented.
+* Voting system back end will be implemented by the same night.
+* Team agreed on a voting system functionality.   
+Definitions:
+    1. Accepting an answer: marks the answer as the highest one automatically (closest one to the question).  
+    2. Rejecting an answer: marks the answer as "rejected".  
+    3. Upvoting an answer: +1 to votes for the answer.  
+    4. Downvoting an answer: -1 to votes for the answer.  
+
+Let USER1 be the one asking the question, and PUBLIC be other users answering the question. Questions are arranged by ascending order of votes. In other words, questions with the lowest votes will be at the bottom of the page. On the other hand, the question with the highest votes will be at the top of the page, either immediately underneath the "accepted" answer, or at its location, because it is the "accepted" answer and it is also the one with the most votes:  
+* Solely USER1 can accept or reject answers.  
+* USER1 can upvote or downvote answers.  
+* PUBLIC can upvote or downvote answers.  
+
+**Adjournment**  
+The meeting was adjourned at 3:58PM.  
+Minutes submitted by Anthony Le
+
+**Next meeting**  
+March 2, 2018 at 12:15PM at John Molson School of Business 3.285. 
