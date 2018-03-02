@@ -333,22 +333,17 @@ The tutorial meeting was held at 12:15PM on February 16, 2018 at John Molson Sch
 Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
 
 **Teaching Assitant Yi Zeng comments**
-* Make every task an issue and mark or tag it by importance and sprint.
-* Create user stories for sprint 2 and 3.
-* Think about the features to be implemented for sprint 3.
+* Create tests for Travis CI.
+* Assign issues to members and label on GitHub.
+* Good job!
 
 **Open issues**
-* Answers do not follow their question boxes, but stay at their location and new questions shift by order.
-* Discuss what features have to be completed by February 13, 2018, before the end of sprint 2.
+* Issue that occured while demonstrating to TA:
+    When a user is logged in and downvotes a question, this one cannot log out.
   
 **Accomplished actions**
-* Assignment of tasks to be completed before the end of sprint 2:
-    1. Accepting and rejecting answers
-    2. Voting system:  
-        Upvoting and downvoting  
-    3. Page for each question and its answers
-* Discussion on the voting system functionality.
-* Discussion on the search system functionality.
+* Fixed bug regarding a user downvoting a question that cannot log out.
+* Tasks assigned to members to start on during reading week.
 
 **Adjournment**  
 The meeting was adjourned at 1:10PM.  
@@ -365,24 +360,14 @@ The scrum meeting was held at 3:00PM on February 20, 2018 on Slack.
 Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
-* Finish the features discussed in previous meeting by February 13, 2018.
-* Discuss if any member needs assistance.
-* Discuss voting system functionality.
+* Change layout of website.
+* Add header and body for questions.
+* Implement search engine.
+* Add tests for frontend and backend for Travis CI.
+* Create new issues for every tasks, even if they are sub-tasks.
   
 **Accomplished actions**
-* Page for each question and its answers is implemented.
-* Voting system back end will be implemented by the same night.
-* Team agreed on a voting system functionality.   
-Definitions:
-    1. Accepting an answer: marks the answer as the highest one automatically (closest one to the question).  
-    2. Rejecting an answer: marks the answer as "rejected".  
-    3. Upvoting an answer: +1 to votes for the answer.  
-    4. Downvoting an answer: -1 to votes for the answer.  
-
-Let USER1 be the one asking the question, and PUBLIC be other users answering the question. Questions are arranged by ascending order of votes. In other words, questions with the lowest votes will be at the bottom of the page. On the other hand, the question with the highest votes will be at the top of the page, either immediately underneath the "accepted" answer, or at its location, because it is the "accepted" answer and it is also the one with the most votes:  
-* Solely USER1 can accept or reject answers.  
-* USER1 can upvote or downvote answers.  
-* PUBLIC can upvote or downvote answers.  
+* Tasks assigned to several members.
 
 **Adjournment**  
 The meeting was adjourned at 3:58PM.  
