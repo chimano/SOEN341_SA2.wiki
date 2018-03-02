@@ -344,6 +344,8 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
 **Accomplished actions**
 * Fixed bug regarding a user downvoting a question that cannot log out.
 * Tasks assigned to members to start on during reading week.
+* Discussion on a new system to implement later on:
+    Bounty coin system.
 
 **Adjournment**  
 The meeting was adjourned at 1:10PM.  
