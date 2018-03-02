@@ -338,14 +338,14 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
 * Good job!
 
 **Open issues**
-* Issue that occured while demonstrating to TA:
-    When a user is logged in and downvotes a question, this one cannot log out.
+* Issue that occured while demonstrating to TA:    
+     When a user is logged in and downvotes a question, this one cannot log out.
   
 **Accomplished actions**
 * Fixed bug regarding a user downvoting a question that cannot log out.
 * Tasks assigned to members to start on during reading week.
-* Discussion on a new system to implement later on:
-    Bounty coin system.
+* Discussion on a new system to implement later on:    
+     Bounty coin system.
 
 **Adjournment**  
 The meeting was adjourned at 1:10PM.  
