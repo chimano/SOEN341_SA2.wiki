@@ -13,9 +13,8 @@
 * [Meeting 8](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-8) on February 9, 2018
 * [Meeting 9](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-9) on February 11, 2018
 ### Sprint 3
-* [Meeting ]
-* [Meeting ]
-* [Meeting ]
+* [Meeting 10](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-10) on February 16, 2018
+* [Meeting 11](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-11) on February 20, 2018
 ### Sprint 4
 * [Meeting ]
 * [Meeting ]
@@ -325,3 +324,32 @@ Minutes submitted by Anthony Le
 
 **Next meeting**  
 TBA
+
+## Meeting #10
+**Call to order**  
+The tutorial meeting was held at 12:15PM on February 16, 2018 at John Molson School of Business 3.285.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
+
+**Teaching Assitant Yi Zeng comments**
+* Make every task an issue and mark or tag it by importance and sprint.
+* Create user stories for sprint 2 and 3.
+* Think about the features to be implemented for sprint 3.
+
+**Open issues**
+* Answers do not follow their question boxes, but stay at their location and new questions shift by order.
+* Discuss what features have to be completed by February 13, 2018, before the end of sprint 2.
+  
+**Accomplished actions**
+* Assignment of tasks to be completed before the end of sprint 2:
+    1. Accepting and rejecting answers
+    2. Voting system:  
+        Upvoting and downvoting  
+    3. Page for each question and its answers
+* Discussion on the voting system functionality.
+* Discussion on the search system functionality.
+
+**Adjournment**  
+The meeting was adjourned at 1:10PM.  
+Minutes submitted by Anthony Le
