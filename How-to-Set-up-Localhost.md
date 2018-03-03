@@ -34,3 +34,7 @@
    `$ python manage.py migrate` or `$ python3 manage.py migrate` (Django’s way of propagating changes you make to your models)
 
    `$ python manage.py runserver` or `$ python3 manage.py runserver` (run on localhost)
+   
+   `$ python manage.py makemigrations` or `$ python3 manage.py makemigrations` 
+
+
