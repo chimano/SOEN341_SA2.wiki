@@ -26,7 +26,7 @@ GET
 id = Integer
 
 ### Success Response:
-{ id: Integer, question_text: String, date_created: String, user_id: { username: String } }
+{ id: Integer,question_head: String, question_text: String, date_created: String, user_id: { username: String } }
 
 ***
 
@@ -48,10 +48,11 @@ limit = Integer
 ### Success Response:
 
 { question_list: [{ id: int,
-                    question_text: string,
-                    date_created: string,
+                    question_text: String,
+                    question_head: String
+                    date_created: String,
                     user_id: {
-                        username: string
+                        username: String
                     },
                     points: Integer
                    }, ...]
@@ -72,7 +73,9 @@ POST
 
 ### Data Parameters:
 #### Required Parameters:
-question = String
+question_head = String
+#### Optional Parameters:
+question_text = String
 
 ### Success Response:
 It saves the question in the database and it returns the id of the newly created question in the form of:
