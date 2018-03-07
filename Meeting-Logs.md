@@ -379,7 +379,7 @@ Minutes submitted by Anthony Le
 **Next meeting**  
 March 2, 2018 at 12:15PM at John Molson School of Business 3.285. 
 
-## Meeting #10
+## Meeting #12
 **Call to order**  
 The tutorial meeting was held at 12:27PM on March 2, 2018 at John Molson School of Business 3.285.  
   
