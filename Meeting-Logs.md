@@ -15,7 +15,7 @@
 ### Sprint 3
 * [Meeting 10](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-10) on February 16, 2018
 * [Meeting 11](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-11) on February 20, 2018
-* [Meeting 12](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-11) on March 2, 2018
+* [Meeting 12](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-12) on March 2, 2018
 ### Sprint 4
 * [Meeting ]
 * [Meeting ]
