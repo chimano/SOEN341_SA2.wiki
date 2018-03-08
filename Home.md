@@ -26,6 +26,9 @@ Building and running the website requires React that can be found [here](https:/
 The building of the site also requires the web framwork Django that can be found [here](https://www.djangoproject.com/).
 Technologies used to develop the website involve HTML, Javascript, Python and SQLite database.
 
+### Architecture
+Since django is being used in the project, it follows an MVT (Model, View, Template) design pattern that is very similar to MVC. However in MVT, the View is where all the logic is handled, the Model is how the data is structured and the Template is how the data is presented.
+[[https://github.com/chimano/SOEN341_SA2/blob/master/Images/SP3_blockdiagram-1.jpg]]
 You can see the database layout [here](https://github.com/chimano/SOEN341_SA2).
 Please follow the instructions [here](https://github.com/chimano/SOEN341_SA2/wiki/How-to-set-up-localhost) in order to run the website.
 
