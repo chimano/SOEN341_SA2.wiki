@@ -6,6 +6,9 @@
 * [Voting for an answer](#voting-for-an-answer)
 * [Voting for a question](#voting-for-a-question)
 * [Registering a user](#registering-a-user)
+* [Getting information about registered user](#getting-information-about-the-registered-user)
+* [Modifying information of the registered user](#modifying-information-of-the-registered-user)
+* [Getting information about a user by username](#getting-information-about-a-user-by-username)
 * [Searching for a question](#searching-for-a-question)
 
 # REST API Documentation
@@ -176,7 +179,7 @@ q_id = Integer, This is the id of the question you want to vote for
 
 ## Registering a user
 Registers a new user. If successful, the new user is associated with the sessionid and logged in.
-Returns a json representation of the registered user using the user_to_dict serializer.
+Returns a json representation of the registered user using the AccountSerializerPrivate serializer.
 If not successful, returns a error message.
 
 ### URL:
@@ -191,34 +194,126 @@ username = String, password = String
 #### Optional parameters:
 email = String
 
-### Sample Response:
-`{
-    "id": 6,
-    "password": "pbkdf2_sha256$100000$etEbXsxl5tZB$/seTO4+B7dLMAIeHtnFxMBi1jjKLLMxXmcHILir8DTc=",
-    "last_login": "2018-02-18T00:05:34.662Z",
-    "is_superuser": false,
-    "username": "myuser2",
-    "first_name": "",
-    "last_name": "",
-    "email": "",
-    "is_staff": false,
-    "is_active": true,
-    "date_joined": "2018-02-18T00:05:34.361Z",
-    "groups": [],
-    "user_permissions": [],
-    "profile": {
-        "id": 6,
-        "user_id": 6,
-        "about_me": "Add something about yourself",
-        "reputation": 0,
-        "upvoted_questions": [],
-        "downvoted_questions": [],
-        "upvoted_answers": [],
-        "downvoted_answers": []
-    }
-}`
+### Sample Response (AccountSerializerPritave)
+` {`
+     `"id": 6,`
+     `"password": "pbkdf2_sha25600000$etEbXsxl5tZB$/seTO4+B7dLMAIeHtnFxMBi1jjKLLMxXmcHILir8DTc=",`
+     `"last_login": "2018-02-18T00:05:34.662Z",`
+     `"is_superuser": false,`
+     `"username": "myuser2",`
+     `"first_name": "",`
+     `"last_name": "",`
+     `"email": "",`
+     `"is_staff": false,`
+     `"is_active": true,`
+     `"date_joined": "2018-02-18T00:05:34.361Z",`
+     `"groups": [],`
+     `"user_permissions": [],`
+     `"profile": {`
+         `"id": 6,`
+         `"user_id": 6,`
+         `"about_me": "Add something about yourself",`
+         `"reputation": 0,`
+         `"upvoted_questions": [],`
+         `"downvoted_questions": [],`
+         `"upvoted_answers": [],`
+         `"downvoted_answers": []`
+     `}`
+`}`
 
 ***
+
+## Getting information about the registered user
+If successful returns a json representation of the registered user using the AccountSerializerPrivate serializer.
+If not successful, returns a error message.
+
+### URL:
+/api/user/me/
+
+### Method:
+GET
+
+### Sample Response (AccountSerializerPritave)
+` {`
+     `"id": 6,`
+     `"password": "pbkdf2_sha25600000$etEbXsxl5tZB$/seTO4+B7dLMAIeHtnFxMBi1jjKLLMxXmcHILir8DTc=",`
+     `"last_login": "2018-02-18T00:05:34.662Z",`
+     `"is_superuser": false,`
+     `"username": "myuser2",`
+     `"first_name": "",`
+     `"last_name": "",`
+     `"email": "",`
+     `"is_staff": false,`
+     `"is_active": true,`
+     `"date_joined": "2018-02-18T00:05:34.361Z",`
+     `"groups": [],`
+     `"user_permissions": [],`
+     `"profile": {`
+         `"id": 6,`
+         `"user_id": 6,`
+         `"about_me": "Add something about yourself",`
+         `"reputation": 0,`
+         `"upvoted_questions": [],`
+         `"downvoted_questions": [],`
+         `"upvoted_answers": [],`
+         `"downvoted_answers": []`
+     `}`
+`}`
+
+***
+
+## Modifying information of the registered user
+If successful returns a json representation of the registered user using the AccountSerializerPrivate serializer.
+If not successful, returns a error message.
+
+### URL:
+/api/user/me/
+
+### Method:
+POST
+
+#### Optional parameters:
+email = String
+
+last_name = String
+
+first_name = String
+
+about_me = String
+
+### Sample Request:
+`POST localhost:8000/api/user/me/`
+`{"about_me":"My User's profile", "last_name":"MyName", "first_name":"MyFam", "email": null}`
+
+***
+
+## Getting information about a user by username
+If successful returns a json representation of an user using the AccountSerializerPublic serializer.
+If not successful, returns a error message.
+
+### URL:
+/api/user/name/{username}/
+
+### Method:
+GET
+
+### Success Response (AccountSerializerPublic):
+ `{
+     "id": 6,
+     "last_login": "2018-02-18T00:05:34.662Z",
+     "username": "myuser2",
+     "first_name": "",
+     "last_name": "",
+     "email": "",
+     "date_joined": "2018-02-18T00:05:34.361Z",
+     "profile": {
+         "about_me": "Add something about yourself",
+         "reputation": 0,
+     }
+ }`
+
+***
+
 ## Searching for a question
 Given a query string searches for questions that either contain the query in question_text or in username.
 The format is similar to [Getting a list of questions](#getting-a-list-of-questions). If successful, returns a json representation of the questions using the QuestionSerializer. By default this list is sorted in descending order by date created and it limits to 10 questions at most. If not successful, returns a error message.
@@ -237,10 +332,9 @@ order = {asc, desc}
 
 limit = Integer (default 10)
 
-### Success Response:
-QuestionSerializer:
+### Success Response (QuestionSerializer):
 
-{ question_list: [{ id: int,
+`{ question_list: [{ id: int,
                     question_text: string,
                     date_created: string,
                     user_id: {
@@ -248,7 +342,7 @@ QuestionSerializer:
                     },
                     points: Integer
                    }, ...]
-}
+}`
 
 ### Sample Request:
 /api/search/?q=how+to&limit=10&order=desc
