@@ -1,5 +1,5 @@
-Coding style for javascript:
+### Coding style for javascript:
 
-- use the airbnb javascript coding style
+use the airbnb javascript coding style
 
 Github link: https://github.com/airbnb/javascript
