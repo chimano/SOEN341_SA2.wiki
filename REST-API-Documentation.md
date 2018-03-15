@@ -10,6 +10,7 @@
 * [Modifying information of the registered user](#modifying-information-of-the-registered-user)
 * [Getting information about a user by username](#getting-information-about-a-user-by-username)
 * [Searching for a question](#searching-for-a-question)
+* [Getting a list of questions asked and answered by user](#Getting-a-list-of-questions-asked-and-answered-by-username)
 
 # REST API Documentation
 
@@ -349,7 +350,7 @@ limit = Integer (default 10)
 
 ***
 
-## Getting a list of questions asked and answered by username
+## Getting a list of questions asked and answered by user
 Returns a json object of 2 lists of questions. One list is the user's asked questions and the other is the user's answered questions
 
 ### URL:
