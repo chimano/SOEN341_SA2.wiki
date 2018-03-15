@@ -10,7 +10,7 @@
 * [Modifying information of the registered user](#modifying-information-of-the-registered-user)
 * [Getting information about a user by username](#getting-information-about-a-user-by-username)
 * [Searching for a question](#searching-for-a-question)
-* [Getting a list of questions asked and answered by user](#Getting-a-list-of-questions-asked-and-answered-by-username)
+* [Getting a list of questions asked and answered by user](#Getting-a-list-of-questions-asked-and-answered-by-user)
 
 # REST API Documentation
 
