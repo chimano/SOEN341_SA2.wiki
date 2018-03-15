@@ -346,3 +346,45 @@ limit = Integer (default 10)
 
 ### Sample Request:
 /api/search/?q=how+to&limit=10&order=desc
+
+***
+
+## Getting a list of questions asked and answered by username
+Returns a json object of 2 lists of questions. One list is the user's asked questions and the other is the user's answered questions
+
+### URL:
+/api/user/name/<:username>/questions/
+
+### Method:
+GET
+
+### URL Parameters:
+#### Optional parameters:
+order = {asc, desc}
+
+limit = Integer
+
+### Success Response:
+
+{ asked_questions: [{ id: int,
+                    question_text: String,
+                    question_head: String
+                    date_created: String,
+                    user_id: {
+                        username: String
+                    },
+                    points: Integer
+                   }, ...],
+answered_questions: [{ id: int,
+                    question_text: String,
+                    question_head: String
+                    date_created: String,
+                    user_id: {
+                        username: String
+                    },
+                    points: Integer
+                   }, ...]
+}
+
+### Sample Request:
+/api/user/name/testuser/questions/
