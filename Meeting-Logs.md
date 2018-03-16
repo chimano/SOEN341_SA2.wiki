@@ -19,7 +19,7 @@
 ### Sprint 4
 * [Meeting 13](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-13) on March 9, 2018
 * [Meeting 14](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-14) on March 13, 2018
-* [Meeting ]
+* [Meeting 15](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-15) on March 16, 2018
 
 
 ## Meeting Minutes
@@ -417,7 +417,7 @@ March 9, 2018 at 12:15PM at John Molson School of Business 3.285.
 The tutorial meeting was held at 12:15PM on March 9, 2018 at John Molson School of Business 3.285.  
   
 **Attendees**  
-Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
+Chirac Manoukian, Anthony Le, Kevin Lo, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 
 **Teaching Assitant Yi Zeng comments**
 * Change profile page to display all questions asked and answered by the user.
@@ -469,3 +469,35 @@ Minutes submitted by Anthony Le
 **Next meeting**  
 March 16, 2018 at 12:15PM at John Molson School of Business 3.285. 
 
+## Meeting #15
+**Call to order**  
+The tutorial meeting was held at 12:27PM on March 16, 2018 at John Molson School of Business 3.285.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
+
+**Teaching Assitant Yi Zeng comments**
+* Add a profile page.
+* Add frontend integration tests for Travis CI.
+* Add tags or categories for questions.
+* Finish Careers page.
+
+**Open issues**
+* Issue that occured while demonstrating to TA:    
+     Search engine only searches for question body, not question header as well.
+  
+**Accomplished actions**
+* Spring 4 plan:   
+   1. Improve AI of website.   
+   2. Add loading icon for page loading.   
+   3. Advanced search bar to search by tags, header, body, date, etc.   
+   4. Bounty coin system?   
+   5. Link pages in footer.
+   6. Refactor code for a uniform code.
+
+**Adjournment**  
+The meeting was adjourned at 1:33PM.  
+Minutes submitted by Anthony Le
+
+**Next meeting**  
+March 18, 2018 at 7:00PM on Slack.
