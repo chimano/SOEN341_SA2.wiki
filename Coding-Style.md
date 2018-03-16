@@ -12,7 +12,7 @@ How to write class names:
 
 **.block** represents a global class name situated in App.css (they don't have a component name at the beginning)
 
-**.ComponentName** represents class name for the component.
+**.ComponentName** represents the father class name for the component.
 
 **.ComponentName__block** represents the higher level of an abstraction or component.
 
