@@ -477,23 +477,20 @@ The tutorial meeting was held at 12:27PM on March 16, 2018 at John Molson School
 Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobrov, Alireza Sari, Guillaume Ah-ki
 
 **Teaching Assitant Yi Zeng comments**
-* Add a profile page.
-* Add frontend integration tests for Travis CI.
-* Add tags or categories for questions.
+* Make the user experience more seamless.
+* Modify the inner search bar to be clearer of what it accomplishes.
+* Uniformize UI styling from page to page.
 * Finish Careers page.
-
-**Open issues**
-* Issue that occured while demonstrating to TA:    
-     Search engine only searches for question body, not question header as well.
+* Polish the code and final result since we have enough features.
   
 **Accomplished actions**
-* Spring 4 plan:   
-   1. Improve AI of website.   
-   2. Add loading icon for page loading.   
-   3. Advanced search bar to search by tags, header, body, date, etc.   
-   4. Bounty coin system?   
-   5. Link pages in footer.
-   6. Refactor code for a uniform code.
+* Tasks to do by Monday for Sprint 4:   
+   1. Most used tags list.
+   2. Remove CategoryListPage and change it for a sidebar instead for easier access for users.
+   3. UI styling of page.  
+   4. Change color of question when it has been voted (alerts).
+   5. Modify or remove footer.
+   6. Employer account for career page.
 
 **Adjournment**  
 The meeting was adjourned at 1:33PM.  
