@@ -397,7 +397,7 @@ Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Vladislav Dobro
      Search engine only searches for question body, not question header as well.
   
 **Accomplished actions**
-* Spring 4 plan:   
+* Sprint 4 plan:   
    1. Improve AI of website.   
    2. Add loading icon for page loading.   
    3. Advanced search bar to search by tags, header, body, date, etc.   
