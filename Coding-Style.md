@@ -16,7 +16,7 @@ How to write class names:
 
 **.ComponentName__block** represents the higher level of an abstraction or component.
 
-**.ComponentName__block__element** represents a descendent of **block**.
+**.ComponentName__block__element** represents a descendent of **.ComponentName__block**.
 
 **.ComponentName__block--modifier** represents a different state or version of **block**.
 
