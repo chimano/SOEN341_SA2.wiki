@@ -447,23 +447,23 @@ March 12, 2018 at 10:00AM on Slack.
 
 ## Meeting #14
 **Call to order**  
-The scrum meeting was held at 10:00AM on March 12, 2018 on Slack.  
+The scrum meeting was held at 10:00AM on March 13, 2018 on Slack.  
   
 **Attendees**  
 Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
-* Change layout of website.
-* Add header and body for questions.
-* Implement search engine.
-* Add tests for frontend and backend for Travis CI.
-* Create new issues for every tasks, even if they are sub-tasks.
+* Fix Github issues page by checking finished tasks, closing completed issues and expanding the description of the issues.
+* Search examples for UI styling.
+* Modify or completely removed the footer since it contains unnecessary and irrelevant information.
+* Add tests for frontend and backend for Travis CI for more coverage.
   
 **Accomplished actions**
-* Tasks assigned to several members.
+* Finish career page.
+* Finish tags system.
 
 **Adjournment**  
-The meeting was adjourned at 11:00AM.  
+The meeting was adjourned at 10:59AM.  
 Minutes submitted by Anthony Le
 
 **Next meeting**  
