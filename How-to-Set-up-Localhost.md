@@ -24,8 +24,6 @@
 
    `$ pip install -r requirement.txt` (install backend dependencies)
 
-4. Create a file in `SOEN341_SA2/stack_overfull/` called **stackoverfull.db**
-
 5. While in `SOEN341_SA2/stack_overfull/` 
 
 
