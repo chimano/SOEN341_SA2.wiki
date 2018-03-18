@@ -26,8 +26,7 @@
 
 5. While in `SOEN341_SA2/stack_overfull/` 
 
-
-   `$ python manage.py makemigrations` or `$ python3 manage.py makemigrations` 
+   `$ python manage.py makemigrations so_endpoint` or `$ python3 manage.py makemigrations so_endpoint` 
 
    `$ python manage.py migrate` or `$ python3 manage.py migrate` (Django’s way of propagating changes you make to your models)
 
