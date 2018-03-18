@@ -22,8 +22,7 @@
 
    * For Window: `$ virtualenv\Scripts\activate.bat`
 
-   `$ pip install -r requirement.txt` (install backend dependencies) or 
-   `$ python3 pip install -r requirement.txt`(for mac)
+   `$ pip install -r requirement.txt` (install backend dependencies)
 
 3. Get latest **settings.py** file and put it in the `SOEN341_SA2/stack_overfull/stack_overfull` directory
 
