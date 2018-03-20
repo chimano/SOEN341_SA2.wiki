@@ -11,6 +11,7 @@
 * [Getting information about a user by username](#getting-information-about-a-user-by-username)
 * [Searching for a question](#searching-for-a-question)
 * [Getting a list of questions asked and answered by user](#getting-a-list-of-questions-asked-and-answered-by-user)
+* [Getting a list jobs posted by by user](#getting-a-list-jobs-posted-by-a-user)
 
 # REST API Documentation
 
@@ -351,7 +352,7 @@ limit = Integer (default 10)
 ***
 
 ## Getting a list of questions asked and answered by user
-Returns a json object of 2 lists of questions. One list is the user's asked questions and the other is the user's answered questions
+Returns a json object of 4 lists: asked questions, answered questions, upvoted questions and downvoted questions.
 
 ### URL:
 /api/user/name/<:username>/questions/
@@ -360,10 +361,7 @@ Returns a json object of 2 lists of questions. One list is the user's asked ques
 GET
 
 ### URL Parameters:
-#### Optional parameters:
-order = {asc, desc}
-
-limit = Integer
+username = String
 
 ### Success Response:
 
@@ -384,7 +382,58 @@ answered_questions: [{ id: int,
                         username: String
                     },
                     points: Integer
+                   }, ...],
+upvoted_questions: [{ id: int,
+                    question_text: String,
+                    question_head: String
+                    date_created: String,
+                    user_id: {
+                        username: String
+                    },
+                    points: Integer
+                   }, ...],
+downvoted_questions: [{ id: int,
+                    question_text: String,
+                    question_head: String
+                    date_created: String,
+                    user_id: {
+                        username: String
+                    },
+                    points: Integer
                    }, ...]
+}
+
+### Sample Request:
+/api/user/name/testuser/questions/
+
+***
+
+## Getting a list jobs posted by a user
+Returns a json object with a list of jobs posted by a user
+
+### URL:
+/api/user/name/<:username>/jobs/
+
+### Method:
+GET
+
+### URL Parameters:
+username = String
+
+### Success Response:
+
+{posted_positions: [
+        {
+            job_id: Integer,
+            position: String,
+            job_type: String,
+            category: String,
+            company: String,
+            location: String,
+            description: String,
+            date_posted: String
+        }, ....
+]
 }
 
 ### Sample Request:
