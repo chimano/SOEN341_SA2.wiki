@@ -53,17 +53,20 @@ limit = Integer
 
 ### Success Response:
 
-{ question_list: [{ id: int,
-                    question_text: String,
-                    question_head: String
-                    date_created: String,
-                    user_id: {
-                        username: String
-                    },
-                    points: Integer
-                   }, ...]
+```
+{
+    question_list: [{
+        id: int,
+        question_text: String,
+        question_head: String
+        date_created: String,
+        user_id: {
+            username: String
+        },
+        points: Integer
+    }, ...]
 }
-
+```
 ### Sample Request:
 /api/question/?limit=10&order=desc
 
@@ -85,7 +88,9 @@ question_text = String
 
 ### Success Response:
 It saves the question in the database and it returns the id of the newly created question in the form of:
+```
 { id: int }
+```
 
 ***
 
@@ -108,15 +113,19 @@ order = {asc, desc}
 limit = Integer
 
 ### Success Response:
-{ answer_list: [{ id: int,
-                  answer_text: string,
-                  date_created: string,
-                  user_id: {
-                      username: string
-                  },
-                  point: Integer
-                }, ...]
+```
+{
+    answer_list: [{
+        id: int,
+        answer_text: string,
+        date_created: string,
+        user_id: {
+            username: string
+        },
+        point: Integer
+    }, ...]
 }
+```
 
 ### Sample Request:
 /api/answer/?q_id=5&order=asc&limit=100
@@ -138,7 +147,9 @@ q_id = Integer, This is the id of the question you want to save the answer to
 
 ### Success Response:
 It saves the answer in the database and it returns the id of the newly created answer in the form of:
+```
 { id: int }
+```
 
 ***
 
@@ -157,7 +168,12 @@ vote_type = "UP" or "DOWN"
 a_id = Integer, This is the id of the answer you want to vote for
 
 ### Success Response:
-{'sucess': 'Upvoted the answer'}
+```
+{
+    'sucess': 'Upvoted the answer',
+    'points': 1
+}
+```
 
 ***
 
@@ -176,7 +192,12 @@ vote_type = "UP" or "DOWN"
 q_id = Integer, This is the id of the question you want to vote for
 
 ### Success Response:
-{'sucess': 'Upvoted the question'}
+```
+{
+    'sucess': 'Upvoted the question',
+    'points': 1
+}
+````
 
 ***
 
@@ -198,6 +219,7 @@ username = String, password = String
 email = String
 
 ### Sample Response (AccountSerializerPritave)
+```
 ` {`
      `"id": 6,`
      `"password": "pbkdf2_sha25600000$etEbXsxl5tZB$/seTO4+B7dLMAIeHtnFxMBi1jjKLLMxXmcHILir8DTc=",`
@@ -223,7 +245,7 @@ email = String
          `"downvoted_answers": []`
      `}`
 `}`
-
+```
 ***
 
 ## Getting information about the registered user
@@ -237,6 +259,7 @@ If not successful, returns a error message.
 GET
 
 ### Sample Response (AccountSerializerPritave)
+```
 ` {`
      `"id": 6,`
      `"password": "pbkdf2_sha25600000$etEbXsxl5tZB$/seTO4+B7dLMAIeHtnFxMBi1jjKLLMxXmcHILir8DTc=",`
@@ -262,7 +285,7 @@ GET
          `"downvoted_answers": []`
      `}`
 `}`
-
+```
 ***
 
 ## Modifying information of the registered user
@@ -301,6 +324,7 @@ If not successful, returns a error message.
 GET
 
 ### Success Response (AccountSerializerPublic):
+```
  `{
      "id": 6,
      "last_login": "2018-02-18T00:05:34.662Z",
@@ -314,7 +338,7 @@ GET
          "reputation": 0,
      }
  }`
-
+```
 ***
 
 ## Searching for a question
@@ -336,7 +360,7 @@ order = {asc, desc}
 limit = Integer (default 10)
 
 ### Success Response (QuestionSerializer):
-
+```
 `{ question_list: [{ id: int,
                     question_text: string,
                     date_created: string,
@@ -346,7 +370,7 @@ limit = Integer (default 10)
                     points: Integer
                    }, ...]
 }`
-
+```
 ### Sample Request:
 /api/search/?q=how+to&limit=10&order=desc
 
@@ -365,7 +389,7 @@ GET
 username = String
 
 ### Success Response:
-
+```
 { asked_questions: [{ id: int,
                     question_text: String,
                     question_head: String
@@ -403,7 +427,7 @@ downvoted_questions: [{ id: int,
                     points: Integer
                    }, ...]
 }
-
+```
 ### Sample Request:
 /api/user/name/testuser/questions/
 
@@ -422,7 +446,7 @@ GET
 username = String
 
 ### Success Response:
-
+```
 {posted_positions: [
         {
             job_id: Integer,
@@ -436,7 +460,7 @@ username = String
         }, ....
 ]
 }
-
+```
 ### Sample Request:
 /api/user/name/testuser/jobs/
 
@@ -457,4 +481,6 @@ POST
 job_id = Integer
 
 ### Sample Response 
+```
 { success: "Application was successfully created."}
+```
