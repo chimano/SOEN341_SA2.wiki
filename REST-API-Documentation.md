@@ -11,7 +11,7 @@
 * [Getting information about a user by username](#getting-information-about-a-user-by-username)
 * [Searching for a question](#searching-for-a-question)
 * [Getting a list of questions asked and answered by user](#getting-a-list-of-questions-asked-and-answered-by-user)
-* [Getting a list jobs posted by by user](#getting-a-list-jobs-posted-by-a-user)
+* [Getting a list jobs posted by a user](#getting-a-list-jobs-posted-by-a-user)
 
 # REST API Documentation
 
