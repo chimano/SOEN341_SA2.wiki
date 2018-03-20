@@ -12,6 +12,7 @@
 * [Searching for a question](#searching-for-a-question)
 * [Getting a list of questions asked and answered by user](#getting-a-list-of-questions-asked-and-answered-by-user)
 * [Getting a list jobs posted by a user](#getting-a-list-jobs-posted-by-a-user)
+* [Applying for a job](#applying-for-a-job)
 
 # REST API Documentation
 
@@ -437,4 +438,23 @@ username = String
 }
 
 ### Sample Request:
-/api/user/name/testuser/questions/
+/api/user/name/testuser/jobs/
+
+
+***
+
+## Applying for a job
+This url endpoint is used to allow users to apply for a job.
+
+### URL:
+/api/job/application/
+
+### Method:
+POST
+
+### Data Parameters:
+#### Required parameters:
+job_id = Integer
+
+### Sample Response 
+{ success: "Application was successfully created."}
