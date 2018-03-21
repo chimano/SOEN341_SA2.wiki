@@ -508,12 +508,6 @@ The scrum meeting was held at 7:00PM on March 18, 2018 on Slack.
 Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
 
 **Open issues**
-   1. Tasks assigned to members to complete before Sprint 4:   
-* Complete employer account: frontend and backend required.
-* Finish entirely Career page.
-* Edit profile information.
-* Complete JavaScript linter integration.
-
 * Tasks assigned to members to complete before Sprint 4:   
    1. Complete employer account: frontend and backend required.   
    2. Finish entirely Career page.   
