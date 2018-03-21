@@ -20,6 +20,7 @@
 * [Meeting 13](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-13) on March 9, 2018
 * [Meeting 14](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-14) on March 13, 2018
 * [Meeting 15](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-15) on March 16, 2018
+* [Meeting 16](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs#meeting-16) on March 18, 2018
 
 
 ## Meeting Minutes
