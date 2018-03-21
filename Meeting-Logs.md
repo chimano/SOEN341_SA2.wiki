@@ -499,3 +499,34 @@ Minutes submitted by Anthony Le
 
 **Next meeting**  
 March 18, 2018 at 7:00PM on Slack.
+
+## Meeting #16
+**Call to order**  
+The scrum meeting was held at 7:00PM on March 18, 2018 on Slack.  
+  
+**Attendees**  
+Chirac Manoukian, Anthony Le, Li Sun, Kevin Lo, Irina Fakotakis, Alireza Sari, Guillaume Ah-ki
+
+**Open issues**
+   1. Tasks assigned to members to complete before Sprint 4:   
+* Complete employer account: frontend and backend required.
+* Finish entirely Career page.
+* Edit profile information.
+* Complete JavaScript linter integration.
+
+* Tasks assigned to members to complete before Sprint 4:   
+   1. Complete employer account: frontend and backend required.   
+   2. Finish entirely Career page.   
+   3. Edit profile information.   
+   4. Complete JavaScript linter integration.
+  
+**Accomplished actions**
+* Make sure every member will complete their tasks before the end of Sprint 4.
+* Creation of additional issues for assigned tasks.
+
+**Adjournment**  
+The meeting was adjourned at 8:12PM.  
+Minutes submitted by Anthony Le
+
+**Next meeting**  
+March 22, 2018 at 12:15PM at John Molson School of Business 3.285. 
