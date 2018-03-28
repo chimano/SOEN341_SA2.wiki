@@ -1,8 +1,12 @@
 * [Getting a single question](#getting-a-single-question) 
 * [Getting a list of questions](#getting-a-list-of-questions) 
-* [Saving a question in the database](#saving-a-question-in-the-database) 
+* [Saving a question in the database](#saving-a-question-in-the-database)
+* [Editing an question in the database](#editing-an-question-in-the-database)
+* [Deleting an question in the database](#deleting-an-question-in-the-database)
 * [Getting a list of answers for a question](#getting-a-list-of-answers-for-a-question)
 * [Saving an answer in the database](#saving-an-answer-in-the-database)
+* [Editing an answer in the database](#editing-an-answer-in-the-database)
+* [Deleting an answer in the database](#deleting-an-answer-in-the-database)
 * [Voting for an answer](#voting-for-an-answer)
 * [Voting for a question](#voting-for-a-question)
 * [Registering a user](#registering-a-user)
@@ -94,6 +98,48 @@ It saves the question in the database and it returns the id of the newly created
 
 ***
 
+## Editing a question in the database
+
+### URL:
+/api/question/
+
+### Method:
+PUT
+
+### Data Parameters:
+#### Required Parameters:
+q_id = Integer
+question_head = String
+question_text = String
+
+### Success Response:
+It edits the question in the database and it returns the id of the question in the form of:
+```
+{ id: int }
+```
+
+***
+
+## Deleting a question in the database
+
+### URL:
+/api/question/
+
+### Method:
+DELETE
+
+### Data Parameters:
+#### Required Parameters:
+q_id = Integer
+
+### Success Response:
+
+```
+{ success: "Question has been deleted" }
+```
+
+***
+
 ## Getting a list of answers for a question
 Returns a json object for a list of answers. By default this list is sorted in descending order by date created and it limits to 10 answers at most.
 
@@ -151,6 +197,47 @@ It saves the answer in the database and it returns the id of the newly created a
 { id: int }
 ```
 
+***
+
+## Editing an answer in the database
+
+### URL:
+/api/answer/
+
+### Method:
+PUT
+
+### Data Parameters:
+#### Required Parameters:
+answer_text = String
+a_id = Integer, This is the id of the answer you want to edit
+
+### Success Response:
+It edits the answer in the database and it the id of the answer in the form of:
+```
+{ id: int }
+```
+
+
+***
+
+## Deleting an answer in the database
+
+### URL:
+/api/answer/
+
+### Method:
+DELETE
+
+### Data Parameters:
+#### Required Parameters:
+a_id = Integer, This is the id of the answer you want to delete
+
+### Success Response:
+It edits the answer in the database and it the id of the answer in the form of:
+```
+{ success: "Answer has been deleted" }
+```
 ***
 
 ## Voting for an answer
