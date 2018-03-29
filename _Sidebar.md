@@ -6,4 +6,5 @@
 * [Meeting Minutes](https://github.com/chimano/SOEN341_SA2/wiki/Meeting-Logs)
 * [User Stories](https://github.com/chimano/SOEN341_SA2/wiki/User-Stories-Logs)
 * [How to Setup Localhost](https://github.com/chimano/SOEN341_SA2/wiki/How-to-Set-up-Localhost)
+* [How to Setup VScode workspace](https://github.com/chimano/SOEN341_SA2/wiki/Setup-vscode-workspace)
 
