@@ -36,6 +36,8 @@ Since django is being used in the project, it follows an MVT (Model, View, Templ
 [[https://github.com/chimano/SOEN341_SA2/blob/master/Images/341dia_Career.jpg]]
 #### Detailed Architecture on Profile Related Classes
 [[https://github.com/chimano/SOEN341_SA2/blob/master/Images/341dia_Profile.jpg]]
+#### Detailed Frontend Architecture
+
 You can see the database layout [here](https://github.com/chimano/SOEN341_SA2).
 Please follow the instructions [here](https://github.com/chimano/SOEN341_SA2/wiki/How-to-set-up-localhost) in order to run the website.
 
