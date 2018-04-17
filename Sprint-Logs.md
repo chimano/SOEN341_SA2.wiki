@@ -31,21 +31,23 @@
 ## Sprint 3
 
 **Features**
-1)
-2)
-3)
-4)
+1) Search Engine
+2) Question Categories
+3) Tags
+4) Career Page
 
 **Tasks**
-*
-*
+* Lint
+* Refactor
+* Tests
 
 ## Sprint 4
 
 **Features**
-1)
-2)
+1) Hottest Tags Section
+2) Employer Account
 
 **Tasks**
-*
-*
+* Lint
+* Refactor
+* Tests
