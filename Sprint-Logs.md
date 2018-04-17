@@ -35,6 +35,7 @@
 2) Question Categories
 3) Tags
 4) Career Page
+5) Profile Page
 
 **Tasks**
 * Lint
@@ -46,8 +47,10 @@
 **Features**
 1) Hottest Tags Section
 2) Employer Account
+3) Profile Page Tabs
 
 **Tasks**
 * Lint
 * Refactor
 * Tests
+* UI Modification
