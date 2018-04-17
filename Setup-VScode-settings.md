@@ -1,4 +1,4 @@
-Download these vscode extensions:
+Download these VScode extensions:
 - Flow language support
 - ESLINT
 - prettier
